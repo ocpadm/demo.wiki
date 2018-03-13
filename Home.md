@@ -1,1 +1,3 @@
-# Jenkins Pipelines and Docker, all you need to do DevOps
+# Jenkins Pipelines and Docker
+# All you need to start DevOps
+There is to much talking and Bla on the internet about this subject. For most business models the ideal DevOps does not fit the existing ITIL process. Most companies simply need to have something like change and release management in place, because it takes more than simply throwing your software to production after some automated tests.
