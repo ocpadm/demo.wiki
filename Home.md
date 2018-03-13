@@ -1,3 +1,5 @@
 # Jenkins Pipelines and Docker
 # All you need to start DevOps
-There is to much talking and Bla on the internet about this subject. For most business models the ideal DevOps does not fit the existing ITIL process. Most companies simply need to have something like change and release management in place, because it takes more than simply throwing your software to production after some automated tests.
+There is too much talking and Bla on the internet about this subject. For most business models the ideal DevOps does not fit the existing ITIL processes. Most companies simply need to have something like change and release management in place, because it takes more than simply throwing your software to production after some automated tests.
+## Jenkins Pipeline integration
+Most companies track their work on JIRA, source code management with BitBucket or Github and support their ITIL processes with HPSM. [Jenkins Pipelines](https://jenkins.io/doc/book/pipeline/) provides the facility to declaratively design your release workflows with [Jenkins Blue Ocean](https://jenkins.io/projects/blueocean/) and integrate with JIRA through library extensions like [JIRA Pipelines Steps plugin](https://jenkinsci.github.io/jira-steps-plugin/)
